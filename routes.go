@@ -8,7 +8,7 @@ import (
 	"sync"
 	"time"
 
-	tdigest "github.com/caio/go-tdigest"
+	tdigest "github.com/caio/go-tdigest/v4"
 )
 
 const flushPeriod = 15 * time.Second
